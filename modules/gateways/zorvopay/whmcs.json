@@ -1,0 +1,35 @@
+{
+  "schema": "1.0",
+  "type": "whmcs-gateways",
+  "name": "zorvopay",
+  "license": "GPL-2.0-or-later",
+  "category": "payments",
+  "description": {
+    "name": "Zorvopay",
+    "tagline": "Accept payments via Zorvopay with automatic checkout redirect and server-side webhook verification.",
+    "long": "Official Zorvopay payment gateway module for WHMCS. Accept payments seamlessly with hosted checkout, automatic return verification, and instant webhook callbacks.",
+    "features": [
+      "Seamless redirect checkout flow",
+      "Server-side payment verification via /api/verify-payment",
+      "Automatic webhook and return callback handling",
+      "Secure SSL/TLS API communication",
+      "Native WHMCS gateway and module logging"
+    ]
+  },
+  "logo": {
+    "filename": "logo.png"
+  },
+  "support": {
+    "homepage": "https://securesoftpay.shop",
+    "learn_more": "https://securesoftpay.shop/terms.php",
+    "email": "support@securesoftpay.shop",
+    "support_url": "https://securesoftpay.shop/contact.php",
+    "docs_url": "https://securesoftpay.shop/developers.php"
+  },
+  "authors": [
+    {
+      "name": "Zorvo",
+      "homepage": "https://securesoftpay.shop"
+    }
+  ]
+}
